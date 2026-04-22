@@ -1,0 +1,22 @@
+mkdir 10
+cd 10
+
+notepad app.py
+notepad requirements.txt
+notepad test_app.py
+
+mkdir .github
+mkdir .github\workflows
+
+cd .github\workflows
+notepad python-test.yml
+cd ..
+cd ..
+
+git init
+git add .
+git commit -m "Add GitHub Actions test workflow"
+
+git remote add origin https://github.com/ANANDHU1114/10.git
+git branch -M main
+git push -u origin main

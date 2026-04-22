@@ -1,0 +1,16 @@
+mkdir 8th
+cd 8th
+
+notepad app.py
+notepad requirements.txt
+notepad Dockerfile
+
+dir
+
+rename-item Dockerfile.txt Dockerfile
+
+docker build -t flask-container .
+
+docker run -d -p 5000:5000 --name myflask flask-container
+
+docker ps

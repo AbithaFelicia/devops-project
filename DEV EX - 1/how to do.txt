@@ -1,0 +1,15 @@
+mkdir myproject
+cd myproject
+git init
+notepad README.md
+git add README.md
+git commit -m "Initial commit: add README"
+git checkout -b feature/hello
+notepad hello.txt
+git add hello.txt
+git commit -m "feat: add hello.txt"
+git remote add origin https://github.com/URK23CS1114/myproject.git
+git remote -v
+git push -u origin feature/hello
+git branch
+git log --oneline
